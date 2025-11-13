@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet Fibra Óptica - Velocidad y Confiabilidad</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .hero h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .benefit-card {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .benefit-card h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .plans {
+            margin: 3rem 0;
+        }
+
+        .plans h2 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .plan-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .plan-card:hover {
+            border-color: #667eea;
+            transform: scale(1.05);
+        }
+
+        .plan-card.featured {
+            border-color: #667eea;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .plan-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .plan-card.featured h3,
+        .plan-card.featured .price,
+        .plan-card.featured .speed {
+            color: white;
+        }
+
+        .speed {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #667eea;
+            margin: 1rem 0;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            color: #764ba2;
+            margin: 1rem 0;
+        }
+
+        .features {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .features li {
+            padding: 0.5rem 0;
+        }
+
+        .features li:before {
+            content: "✓ ";
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .plan-card.featured .features li:before {
+            color: #ffeb3b;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #764ba2;
+        }
+
+        .plan-card.featured .btn {
+            background: white;
+            color: #667eea;
+        }
+
+        .plan-card.featured .btn:hover {
+            background: #f0f0f0;
+        }
+
+        .contact {
+            background: #f8f9fa;
+            padding: 3rem 1rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .contact h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            margin-top: 2rem;
+        }
+
+        .contact-info p {
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .speed {
+                font-size: 2rem;
+            }
+
+            .price {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌐 Internet Fibra Óptica</h1>
+        <p>La velocidad que necesitas, la confiabilidad que mereces</p>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Conectividad de Alta Velocidad para tu Hogar o Negocio</h2>
+            <p>Experimenta la diferencia con nuestra tecnología de fibra óptica de última generación</p>
+        </section>
+
+        <section class="benefits">
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <h3>Ultra Rápido</h3>
+                <p>Velocidades de hasta 1 Gbps para descargas y streaming sin interrupciones</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="icon">🛡️</div>
+                <h3>Confiable</h3>
+                <p>99.9% de tiempo de actividad con tecnología resistente a interferencias</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="icon">📡</div>
+                <h3>Baja Latencia</h3>
+                <p>Perfecto para gaming, videollamadas y trabajo remoto</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="icon">💰</div>
+                <h3>Mejor Precio</h3>
+                <p>Planes competitivos sin costos ocultos ni tarifas sorpresa</p>
+            </div>
+        </section>
+
+        <section class="plans">
+            <h2>Nuestros Planes</h2>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <h3>Plan Básico</h3>
+                    <div class="speed">100 Mbps</div>
+                    <div class="price">$29.99/mes</div>
+                    <ul class="features">
+                        <li>Ideal para navegación web</li>
+                        <li>Streaming en HD</li>
+                        <li>Hasta 3 dispositivos</li>
+                        <li>Instalación gratis</li>
+                        <li>Soporte 24/7</li>
+                    </ul>
+                    <a href="#" class="btn">Contratar Ahora</a>
+                </div>
+
+                <div class="plan-card featured">
+                    <h3>Plan Premium</h3>
+                    <div class="speed">500 Mbps</div>
+                    <div class="price">$49.99/mes</div>
+                    <ul class="features">
+                        <li>Perfecto para familias</li>
+                        <li>Streaming 4K simultáneo</li>
+                        <li>Hasta 8 dispositivos</li>
+                        <li>Instalación gratis</li>
+                        <li>Router WiFi 6 incluido</li>
+                        <li>Soporte prioritario 24/7</li>
+                    </ul>
+                    <a href="#" class="btn">Más Popular</a>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Plan Ultra</h3>
+                    <div class="speed">1 Gbps</div>
+                    <div class="price">$79.99/mes</div>
+                    <ul class="features">
+                        <li>Máxima velocidad</li>
+                        <li>Gaming sin lag</li>
+                        <li>Dispositivos ilimitados</li>
+                        <li>Instalación gratis</li>
+                        <li>Router WiFi 6E incluido</li>
+                        <li>IP estática opcional</li>
+                        <li>Soporte VIP 24/7</li>
+                    </ul>
+                    <a href="#" class="btn">Contratar Ahora</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="contact">
+        <div class="container">
+            <h2>¿Listo para dar el salto a la fibra óptica?</h2>
+            <p>Contáctanos hoy y descubre cómo podemos mejorar tu experiencia de internet</p>
+            <div class="contact-info">
+                <p>📞 Teléfono: 1-800-FIBRA-NET</p>
+                <p>📧 Email: info@fibraoptica.com</p>
+                <p>💬 Chat en vivo disponible 24/7</p>
+            </div>
+            <a href="#" class="btn">Solicitar Información</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Internet Fibra Óptica. Todos los derechos reservados.</p>
+        <p>Conectando el futuro, hoy.</p>
+    </footer>
+</body>
+</html>
